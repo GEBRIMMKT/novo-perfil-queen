@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Novo perfil The Queen</title>
+<meta name="claude:search" content="Prévia do novo perfil de Instagram do salão The Queen, em Sobradinho. Mostra dois celulares, antes e depois, com foto, bio, destaques, posts, Reels e página de links. Dá para tocar nos posts, passar os carrosséis, assistir aos vídeos e montar uma resposta de aprovação. Visual em marrom chocolate e off-white.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--choc:#2B1710;--mar:#664B42;--car:#A17251;--areia:#DCC9B6;--creme:#EBDCCB;--off:#F7F4F0;--ig:#111;--sub:#6b6b6b}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--off);color:var(--choc);font:16px/1.5 "Helvetica Neue",Helvetica,Inter,Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--car);outline-offset:2px}
+h1,h2,h3,p{margin:0}
+h1,h2{font-weight:300;letter-spacing:-.045em;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,50px)}
+.wrap{max-width:1120px;margin:auto;padding-inline:max(20px,4vw)}
+
+/* topo */
+.topo{background:var(--choc);color:var(--off);padding-block:clamp(28px,4vw,52px) 0}
+.cab{display:grid;gap:14px;justify-items:center;text-align:center;margin-bottom:28px}
+.cab img{width:64px}
+h1{font-size:clamp(34px,6vw,60px)}
+.cab p{max-width:46ch;color:var(--creme)}
+.troca{display:none;background:#432c23;border-radius:99px;padding:4px;width:min(320px,100%)}
+.troca button{flex:1;min-height:44px;border-radius:99px;font-weight:500}
+.troca [aria-pressed=true]{background:var(--off);color:var(--choc)}
+.fones{display:grid;grid-template-columns:minmax(0,390px) minmax(0,390px);gap:clamp(24px,7vw,90px);justify-content:center;align-items:start}
+.lado>p{text-align:center;font-size:20px;font-weight:500;margin-bottom:14px}
+.fundo{background:linear-gradient(var(--choc) 62%,var(--off) 62%);padding-bottom:12px}
+.fone{position:relative;background:#000;border-radius:46px;padding:10px;box-shadow:0 24px 50px rgba(20,8,3,.35)}
+.tela{position:relative;height:760px;border-radius:37px;overflow:hidden;background:#fff;color:var(--ig);font-size:14px;line-height:1.38}
+.rola{height:100%;overflow-y:auto;overscroll-behavior:auto;scrollbar-width:none}
+.rola::-webkit-scrollbar{display:none}
+.antes .rola{overflow:hidden}
+
+/* instagram */
+.barra{display:flex;justify-content:space-between;align-items:center;padding:16px 18px 8px;font-weight:700;font-size:19px;position:sticky;top:0;background:#fff;z-index:2}
+.barra svg{width:24px}
+.perfil{padding:6px 16px 0}
+.linha{display:flex;align-items:center;gap:22px}
+.av{width:86px;height:86px;border-radius:50%;object-fit:cover;border:1px solid #ddd;flex:none}
+.nums{display:flex;flex:1;justify-content:space-between;text-align:left}
+.nums b{display:block;font-size:16px}
+.bio{margin-top:12px}
+.bio b{font-weight:700}
+.lk{color:#0b3d78;font-weight:500;text-align:left;display:inline-block;padding-block:3px}
+.bts{display:flex;gap:7px;margin:14px 0 4px}
+.bts span{flex:1;background:#efefef;border-radius:9px;text-align:center;padding:7px 4px;font-weight:600}
+.hl{display:flex;gap:14px;overflow-x:auto;padding:14px 16px 12px;scrollbar-width:none}
+.hl::-webkit-scrollbar{display:none}
+.antes .hl{overflow:hidden}
+.hl>*{flex:none;width:68px;text-align:center;font-size:12px}
+.hl img{width:66px;height:66px;border-radius:50%;object-fit:cover;outline:1px solid #cfcfcf;outline-offset:3px;margin:4px auto 9px}
+.abas{display:flex;border-top:1px solid #e5e5e5}
+.abas i{flex:1;height:42px;display:grid;place-items:center;color:#888}
+.abas i:first-child{color:#111;border-bottom:2px solid #111}
+.abas svg{width:22px}
+.gr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+.gr>*{position:relative;aspect-ratio:3/4;overflow:hidden;background:#eee}
+.gr img{width:100%;height:100%;object-fit:cover}
+.antes .gr img{object-position:top}
+.gr svg{position:absolute;top:7px;right:7px;width:17px;fill:#fff;filter:drop-shadow(0 0 3px rgba(0,0,0,.45))}
+.fim{padding:18px;text-align:center;color:var(--sub);font-size:13px}
+.dica{text-align:center;font-size:15px;color:var(--mar);margin-top:16px}
+
+/* camadas dentro do celular */
+.cam{position:absolute;inset:0;z-index:5;background:#fff;display:flex;flex-direction:column}
+.cam header{display:flex;align-items:center;gap:8px;padding:8px 8px 6px;font-weight:700;font-size:16px}
+.volta{width:44px;height:44px;display:grid;place-items:center;flex:none}
+.volta svg{width:24px}
+.corpo{overflow-y:auto;flex:1}
+.quem{display:flex;align-items:center;gap:10px;padding:4px 14px 10px;font-weight:600}
+.quem img{width:34px;border-radius:50%}
+.car{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.car::-webkit-scrollbar{display:none}
+.car img,.car video{flex:0 0 100%;width:100%;height:auto;scroll-snap-align:start}
+video{display:block;background:#000}
+.ctl{display:flex;align-items:center;justify-content:center;gap:14px;font-size:14px}
+.ctl button{width:44px;height:44px;display:grid;place-items:center}
+.ctl svg{width:20px}
+.leg{padding:12px 16px 26px;white-space:pre-line}
+.dest{background:var(--choc);color:var(--off)}
+.dest .corpo{display:grid;align-content:center;justify-items:center;gap:18px;text-align:center;padding:24px}
+.dest .corpo img{width:200px;border-radius:50%}
+.dest h3{font-size:34px;font-weight:300;letter-spacing:-.04em}
+.dest p{font-size:16px;color:var(--creme);max-width:28ch}
+
+/* página de links */
+.links{background:var(--off);color:var(--choc);text-align:center}
+.links .corpo,.lt{padding:20px 22px 28px;display:grid;gap:11px;align-content:start;justify-items:center}
+.links .av,.lt .av{width:92px;height:92px;border:0}
+.links h3{font-size:27px;font-weight:300;letter-spacing:-.045em}.links h3 b{font-weight:700}
+.links p{font-size:15px;line-height:1.4;margin-bottom:6px;color:var(--mar)}
+.bt{width:100%;display:grid;gap:1px;padding:14px 18px;border-radius:14px;text-decoration:none;background:var(--creme);text-align:left;font-size:17px;font-weight:700;letter-spacing:-.02em;color:var(--choc)}
+.bt small{font-size:14px;font-weight:400;letter-spacing:0}
+.bt.pri{background:var(--choc);color:var(--off)}
+.redes{display:flex;gap:22px;font-size:15px;margin-top:6px}
+.redes a{padding:10px 4px}
+
+/* mudanças */
+.sec{padding-block:clamp(44px,7vw,90px)}
+.sec h2+p{margin-top:12px;max-width:60ch;color:var(--mar)}
+.mud{margin-top:34px}
+.mud article{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr) minmax(0,2fr);gap:18px 34px;padding-block:26px;border-top:1px solid var(--areia);align-items:start}
+.mud h3{font-size:26px;font-weight:300;letter-spacing:-.035em;line-height:1.1}
+.mud small{display:block;font-size:14px;color:var(--mar);margin-bottom:5px}
+.velho{color:#7a655b}
+.novo{font-weight:500}
+.par{white-space:pre-line}
+.mini{width:92px;border-radius:50%}
+.capas{background:var(--mar);color:var(--off)}
+.capas .sec h2+p{color:var(--creme)}
+.cg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:26px 20px;margin-top:34px}
+.cg img{border-radius:50%;width:100%;max-width:150px}
+.cg h3{font-size:19px;margin-top:12px;font-weight:700;letter-spacing:-.02em}
+.cg p{font-size:15px;line-height:1.4;color:var(--creme)}
+.dois{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,5vw,60px);margin-top:34px;align-items:start}
+.dois>div>p{font-weight:500;font-size:18px;margin-bottom:12px}
+.folha{border-radius:26px;overflow:hidden;border:1px solid var(--areia);max-width:420px}
+.lt{background:#eceef1;color:#111;text-align:center}
+.lt b{font-size:19px}.lt p{font-size:15px}
+.lt span{display:block;width:100%;background:#fff;border-radius:10px;padding:13px;font-size:15px}
+
+/* aprovação */
+.ap{background:var(--choc);color:var(--off)}
+.ap .sec h2+p{color:var(--creme)}
+.ap fieldset{border:0;border-top:1px solid var(--mar);margin:0;padding:14px 0;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between}
+.ap legend{float:left;font-size:20px;letter-spacing:-.02em;padding:0}
+.op{display:flex;gap:8px}
+.op label{position:relative}
+.op input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.op span{display:block;padding:10px 18px;border-radius:99px;border:1px solid var(--car);min-height:44px}
+.op input:checked+span{background:var(--creme);color:var(--choc);border-color:var(--creme);font-weight:700}
+.op input:focus-visible+span{outline:3px solid var(--off);outline-offset:2px}
+.ap form{margin-top:28px}
+.ap textarea{width:100%;min-height:110px;border-radius:14px;border:0;padding:14px;font:inherit;font-size:16px;background:var(--off);color:var(--choc);margin:8px 0 16px;resize:vertical}
+.cop{background:var(--creme);color:var(--choc);border-radius:99px;padding:14px 26px;font-weight:700;min-height:50px}
+#ok{margin-top:12px;min-height:24px;color:var(--creme)}
+
+@media(max-width:860px){.cg{grid-template-columns:repeat(4,minmax(0,1fr))}.mud article{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.mud h3{grid-column:1/-1}}
+@media(max-width:760px){
+ .troca{display:flex;margin-top:6px}.fones{grid-template-columns:minmax(0,390px)}.lado>p{display:none}
+ .fones[data-v=antes] .depois,.fones[data-v=depois] .antes{display:none}
+}
+@media(max-width:560px){.cg{grid-template-columns:repeat(2,minmax(0,1fr))}.dois,.mud article{grid-template-columns:minmax(0,1fr)}.tela{height:700px}.fone{padding:7px;border-radius:40px}.tela{border-radius:34px}.nums{font-size:13px}.linha{gap:16px}}
+@media(prefers-reduced-motion:no-preference){.car{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<div class="fundo">
+<div class="topo"><div class="wrap cab">
+ <img src="d/coroa.png" alt="Coroa da The Queen">
+ <h1>O novo perfil da The Queen</h1>
+ <p>Chris, veja como o Instagram está hoje e como ele pode ficar. No perfil novo, toque nos posts, nos destaques e no link.</p>
+ <div class="troca" role="group" aria-label="Escolher versão"><button id="v-antes" aria-pressed="false">Antes</button><button id="v-depois" aria-pressed="true">Depois</button></div>
+</div></div>
+<div class="wrap"><div class="fones" data-v="depois">
+ <div class="lado antes"><p style="color:var(--off)">Antes</p><div class="fone"><div class="tela"><div class="rola">
+  <div class="barra">queenstudiobeauty</div>
+  <div class="perfil"><div class="linha"><img class="av" src="a/av.jpg" alt="Foto de perfil atual"><div class="nums"><span><b>78</b>posts</span><span><b>4.953</b>seguidores</span><span><b>155</b>seguindo</span></div></div>
+  <div class="bio"><b>The Queen Studio | Beleza, Head Spa &amp; Terapia Capilar</b><br>👑 Onde sua beleza reina!<br>🏆 +25 mil clientes | Referência em Realinhamento Capilar<br>📍 Sobradinho – DF | Agende seu… <span style="color:#777">mais</span><br><span class="lk">linktr.ee/queenstudiosobradinho</span></div>
+  <div class="bts"><span>Seguindo</span><span>Mensagem</span></div></div>
+  <div class="hl" id="ha"></div><div class="abas" data-abas></div><div class="gr" id="ga"></div>
+ </div></div></div></div>
+
+ <div class="lado depois"><p style="color:var(--off)">Depois</p><div class="fone"><div class="tela" id="tela"><div class="rola" tabindex="0" aria-label="Novo perfil, role para ver os posts">
+  <div class="barra">queenstudiobeauty</div>
+  <div class="perfil"><div class="linha"><img class="av" src="d/av.jpg" alt="Nova foto de perfil, coroa dourada"><div class="nums"><span><b>93</b>posts</span><span><b>4.953</b>seguidores</span><span><b>155</b>seguindo</span></div></div>
+  <div class="bio"><b>The Queen | Salão e Head Spa em Sobradinho</b><br>Especialista em liso desde 2013 | +25 mil clientes<br>Cabelo, unhas, cílios e Head Spa<br>Serra Shopping, Loja 11A, Sobradinho<br>Agende seu horário ↓<br><button class="lk" id="abre-link">linktr.ee/queenstudiosobradinho</button></div>
+  <div class="bts"><span>Seguindo</span><span>Mensagem</span></div></div>
+  <div class="hl" id="hd"></div><div class="abas" data-abas></div><div class="gr" id="gd"></div>
+  <p class="fim">Os posts antigos continuam daqui para baixo.</p>
+ </div><div id="cam"></div></div></div></div>
+</div>
+<p class="dica">Prévia montada para aprovação. Nada foi publicado ainda.</p></div>
+</div>
+
+<main>
+<div class="wrap sec">
+ <h2>O que muda e por quê</h2>
+ <div class="mud">
+  <article><h3>Foto de perfil</h3><div class="velho"><small>Antes</small><img class="mini" src="a/av.jpg" alt="Logo atual"></div><div class="novo"><small>Depois</small><img class="mini" src="d/av.jpg" alt="Nova coroa"><p style="margin-top:12px;font-weight:400">No celular a foto aparece bem pequena. Só a coroa, sem as frases em volta, dá para reconhecer de longe.</p></div></article>
+  <article><h3>Nome do perfil</h3><div class="velho"><small>Antes</small>The Queen Studio | Beleza, Head Spa &amp; Terapia Capilar</div><div class="novo"><small>Depois</small>The Queen | Salão e Head Spa em Sobradinho<p style="margin-top:8px;font-weight:400">O nome ajuda na busca do Instagram. Agora ele traz “salão” e “Sobradinho”.</p></div></article>
+  <article><h3>Bio</h3><div class="velho par"><small>Antes</small>👑 Onde sua beleza reina!
+🏆 +25 mil clientes | Referência em Realinhamento Capilar
+📍 Sobradinho – DF | Agende seu…</div><div class="novo"><small>Depois</small><span class="par">Especialista em liso desde 2013 | +25 mil clientes
+Cabelo, unhas, cílios e Head Spa
+Serra Shopping, Loja 11A, Sobradinho
+Agende seu horário ↓</span><p style="margin-top:8px;font-weight:400">Diz logo a especialidade, os serviços e onde fica. O convite para agendar fica colado no link.</p></div></article>
+  <article><h3>Feed</h3><div class="velho"><small>Antes</small>Cada post com uma letra, uma cor e um estilo.</div><div class="novo"><small>Depois</small>15 publicações novas com a mesma cara<p style="margin-top:8px;font-weight:400">São 9 posts, 4 artes de Natal e 2 Reels, com fotos e vídeos feitos no salão. Os três primeiros ficam fixados.</p></div></article>
+ </div>
+</div>
+
+<div class="capas"><div class="wrap sec">
+ <h2>Destaques organizados</h2>
+ <p>Os stories que já existem podem ser reaproveitados. “O salão” e “Dúvidas” são novos e precisam de stories próprios.</p>
+ <div class="cg" id="cg"></div>
+</div></div>
+
+<div class="wrap sec">
+ <h2>Um link que leva direto ao agendamento</h2>
+ <p>O endereço continua o mesmo. Muda a ordem: hoje o primeiro botão é o TikTok, e o WhatsApp é só um ícone.</p>
+ <div class="dois">
+  <div><p>Antes</p><div class="folha lt"><img class="av" src="a/av.jpg" alt=""><b>@queenstudiosobradinho</b><p>✨ Beleza, autocuidado &amp; bem-estar 👑 Especialista em realinhamento desde 2013 📍 Sobradinho - DF 📲Agende seu horário</p><span>Tik Tok</span><span>Head Spa | The Queen Beauty Studio</span><span>Localização</span><span>Site The Queen</span></div></div>
+  <div><p>Depois</p><div class="folha links"><div class="corpo" id="lp"></div></div></div>
+ </div>
+</div>
+
+<div class="ap"><div class="wrap sec">
+ <h2>Chris, o que você achou?</h2>
+ <p>Marque cada parte, copie a resposta e mande para a Laila no WhatsApp.</p>
+ <form id="form"></form>
+</div></div>
+</main>
+
+<script>
+{
+const $=s=>document.querySelector(s), W='https://api.whatsapp.com/send?phone=5561991659035&text='+encodeURIComponent('Oi! Quero agendar um horário no The Queen.');
+const ic={
+ volta:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 4l-8 8 8 8"/></svg>',
+ ir:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 4l8 8-8 8"/></svg>',
+ pin:'<svg viewBox="0 0 24 24"><path d="M15 2l7 7-3 1-4 4-1 5-4-4-6 7-1-1 7-6-4-4 5-1 4-4z"/></svg>',
+ car:'<svg viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h10a2 2 0 012 2v10a2 2 0 01-2 2H5a2 2 0 01-2-2zM19 7v10a2 2 0 01-2 2H7v2h11a3 3 0 003-3V7z"/></svg>',
+ vid:'<svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6 2h12a4 4 0 014 4v12a4 4 0 01-4 4H6a4 4 0 01-4-4V6a4 4 0 014-4zm4 6v8l6-4z"/></svg>'};
+const abas=`<i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h5v5H3zM10 3h5v5h-5zM17 3h4v5h-4zM3 10h5v5H3zM10 10h5v5h-5zM17 10h4v5h-4zM3 17h5v4H3zM10 17h5v4h-5zM17 17h4v4h-4z"/></svg></i><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M10 8l6 4-6 4z"/></svg></i><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="3"/><circle cx="12" cy="11" r="3"/><path d="M6 20c1-4 11-4 12 0"/></svg></i>`;
+document.querySelectorAll('[data-abas]').forEach(e=>e.innerHTML=abas);
+
+const L={
+"01": "Muita gente chega à The Queen pelo liso. E descobre, já na cadeira, que dá para cuidar de bem mais coisa por aqui.\n\nCabelo, couro cabeludo, Head Spa, unhas, cílios e sobrancelhas, no mesmo endereço em Sobradinho.\n\nPasse para o lado e conheça. Depois me conta: por onde você começaria?\n\nPara agendar, o link está na bio.\n\nSerra Shopping, Loja 11A, Sobradinho, DF\nTerça a sexta, 9h às 18h. Sábado, 9h às 17h.",
+"02": "Muito prazer, eu sou a Chris.\n\nTrabalho com liso desde 2013. E a parte mais importante do meu atendimento acontece antes de qualquer produto: a avaliação.\n\nÉ quando eu entendo o que o seu cabelo já passou, como ele está hoje e o que você espera ver no espelho. Só depois disso a gente fala de técnica.\n\nE, se não for a hora de fazer química, eu vou te dizer.\n\nQuer que eu olhe o seu? Agende pelo link da bio.",
+"03": "Você senta. A gente escuta, explica e só então começa.\n\nPode perguntar no meio, pode contar o que não deu certo da última vez, pode dizer que está com medo de cortar. Tudo isso ajuda no seu atendimento.\n\nSe você já passou por aqui, conta nos comentários como foi. Com a sua autorização, seu relato pode aparecer no nosso perfil.\n\nE, se ainda não veio, o link para agendar está na bio.",
+"04": "Dois cabelos parecidos podem precisar de caminhos bem diferentes. O que muda é a história de cada um.\n\nAntes de alisar, a gente quer saber que química já passou por ele, se o fio ainda tem força e o que você chama de liso.\n\nSalve este post e leve as respostas para a sua avaliação.\n\nQual foi a última química que você fez? Conta aqui.",
+"05": "O Head Spa é um cuidado para o couro cabeludo e também um tempo só seu.\n\nAqui na The Queen existem experiências de 40 a 110 minutos. Cada uma tem a sua combinação de limpeza, massagem, água morna e aromas.\n\nNão sabe qual escolher? Conte quanto tempo você tem e como está chegando. A gente indica.\n\nAgende pelo link da bio.\n\nO Head Spa é uma experiência de cuidado e bem-estar. Não substitui tratamento médico.",
+"06": "Você olha todos os esmaltes e escolhe a mesma cor de sempre? Ou chega sem ideia nenhuma?\n\nConta aqui: qual vai ser a desta semana?\n\nAs unhas também ficam na The Queen. Para agendar, link na bio.",
+"07": "Parece estranho ler isso no perfil de um salão conhecido pelo liso. Mas é exatamente o que a gente acredita.\n\nÀs vezes, o que incomoda é o frizz, o corte ou um fio que precisa se recuperar primeiro. Alisar não resolveria.\n\nPor isso a avaliação vem antes. E, quando a resposta é \"ainda não\", você sai sabendo o motivo e o próximo passo.\n\nJá te disseram \"não\" em um salão e depois você agradeceu?",
+"08": "Sair do salão com o cabelo pronto é ótimo. O que você faz depois também conta.\n\nNeste post estão três cuidados simples para o dia a dia. Se bater dúvida sobre algum produto, traga na próxima visita e a gente olha junto.\n\nSalve para o próximo dia de lavar.\n\nEm qual desses cuidados você mais falha? Pode confessar.",
+"09": "Você não precisa chegar sabendo o nome do procedimento.\n\nConte o que está incomodando, o que já fez no cabelo e quanto tempo tem. A gente ajuda a escolher por onde começar.\n\nO link para falar com a gente está na bio.\n\nSerra Shopping, Loja 11A, Sobradinho, DF.",
+"n1": "Feliz Natal para você que passou por aqui, sentou na nossa cadeira e dividiu um pedacinho da sua vida com a gente.\n\nQue hoje a mesa tenha gente querida, conversa boa e tempo para descansar.\n\nCom carinho, Chris e equipe The Queen.\n\n#FelizNatal #Sobradinho #SobradinhoDF",
+"n2": "Quem senta na minha cadeira me entrega mais do que o cabelo. Me entrega confiança, e eu levo isso a sério.\n\nObrigada por este ano. Um Natal lindo para você e para a sua família.\n\nCom carinho, Chris\n\n#FelizNatal #SalãoEmSobradinho #SobradinhoDF",
+"n3": "Teve conversa, risada, mudança de visual e muita história boa.\n\nObrigada por sentar com a gente este ano. Que o seu Natal seja leve.\n\nMarca aqui quem sempre vem com você.\n\n#FelizNatal #SalãoEmSobradinho #SobradinhoDF",
+"n4": "Já fez o seu pedido? Pode ser descanso, viagem, família reunida ou aquele cabelo novo que você está adiando.\n\nConta aqui nos comentários o que você pediu este ano.\n\n#Natal #SalãoEmSobradinho #SobradinhoDF",
+"r1": "Tem um lugar em Sobradinho que talvez você ainda não conheça.\n\nAqui no The Queen você encontra cabelo, unhas, cílios e head spa em um só espaço, com a Chris te recebendo de perto.\n\nSe ainda não veio, fica o convite.\n\nAgende pelo link da bio.\n\nMarca aqui aquela amiga que precisa conhecer o The Queen.\n\n#Sobradinho #SalãoEmSobradinho #SobradinhoDF #CabeloEUnhas #HeadSpa",
+"r2": "Se eu fosse sua cabeleireira em 2027, começaria por uma coisa: entender de verdade o que o seu cabelo precisa.\n\nO tratamento que funcionou para a sua amiga pode não ser o que o seu fio pede agora. Por isso, antes de escolher qualquer produto, vale olhar com calma para o seu cabelo.\n\nAvaliar primeiro, tratar depois. É assim que a escolha fica mais consciente.\n\nVocê costuma escolher tratamentos sozinha ou pede orientação profissional?\n\n#CuidadosComOCabelo #TratamentoCapilar #CabeloSaudável #SobradinhoDF #SalãoEmSobradinho"
+};
+const seq=(p,n)=>Array.from({length:n},(_,i)=>`p/${p}-${i+1}.jpg`);
+const P=[
+ ['01','Você veio pelo liso. E tem muito mais.',seq('01',6),1],['02','Muito prazer, eu sou a Chris Diniz',seq('02',5),1],['03','Sente. Daqui pra frente é com a gente.',seq('03',4),1],
+ ['04','Antes de alisar, a gente lê a história do seu cabelo',seq('04',5)],['05','A pausa começa na raiz',seq('05',4)],['06','Qual é a sua cor desta semana?',['p/06.jpg']],
+ ['07','Nem todo cabelo precisa de alisamento',['p/07.jpg']],['08','O liso continua em casa',seq('08',4)],['09','Não sabe o que marcar?',['p/09.jpg']],
+ ['r2','Reel: Se eu fosse sua cabeleireira em 2027',['p/r2.jpg'],0,'v/r2.mp4'],['r1','Reel: Você conhece o The Queen?',['p/r1.jpg'],0,'v/r1.mp4'],['n3','Natal: Obrigada por sentar com a gente este ano',['p/n3.jpg']],
+ ['n2','Natal: Obrigada por confiar em mim',['p/n2.jpg']],['n1','Feliz Natal',['p/n1.jpg']],['n4','O que você pediu de Natal?',['p/n4.jpg']]];
+const H=[['chris','Chris Diniz','Quem é a Chris e como ela atende. O nome atual está escrito “Crhis”.'],['liso','Liso','Resultados de realinhamento e como funciona a avaliação.'],['cabelo','Cabelo','Coloração, luzes, corte e tratamentos em um lugar só.'],['spa','Head Spa','As experiências, a duração de cada uma e o ambiente.'],['unhas','Unhas','Junta “mão e pé” e “nails”.'],['salao','O salão','Novo. Onde fica, como chegar e os horários.'],['duvidas','Dúvidas','Novo. Respostas para o que as clientes mais perguntam.']];
+
+$('#ha').innerHTML=['tratamentos','cabelos','realinhamento','head spa','mão e pé','Crhis Diniz'].map((n,i)=>`<div><img src="a/h${i}.jpg" alt="">${n}</div>`).join('');
+$('#ga').innerHTML=[1,2,3,4,5,6].map((n,i)=>`<div><img src="a/${n}.jpg" alt="Post atual ${n}"></div>`).join('');
+$('#hd').innerHTML=H.map((h,i)=>`<button data-h="${i}"><img src="d/${h[0]}.jpg" alt="">${h[1]}</button>`).join('');
+$('#cg').innerHTML=H.map(h=>`<div><img src="d/${h[0]}.jpg" alt=""><h3>${h[1]}</h3><p>${h[2]}</p></div>`).join('');
+$('#gd').innerHTML=P.map((p,i)=>`<button data-p="${i}" aria-label="Abrir: ${p[1]}"><img src="${p[2][0]}" alt="" loading="lazy">${p[3]?ic.pin:p[4]?ic.vid:p[2].length>1?ic.car:''}</button>`).join('');
+const links=`<img class="av" src="d/av.jpg" alt=""><h3>THE QUEEN <b>BEAUTY</b></h3><p>Especialista em liso desde 2013<br>Terça a sexta, 9h às 18h<br>Sábado, 9h às 17h</p>
+<a class="bt pri" href="${W}" target="_blank" rel="noopener">Agendar pelo WhatsApp<small>Conte o que você quer cuidar</small></a>
+<a class="bt" href="https://queen-head-spa-catalogo.lovable.app" target="_blank" rel="noopener">Escolher meu Head Spa<small>Veja as experiências</small></a>
+<a class="bt" href="https://www.google.com/maps/search/?api=1&query=The+Queen+Beauty+Head+Spa+Serra+Shopping+Sobradinho" target="_blank" rel="noopener">Como chegar<small>Serra Shopping, Loja 11A, Sobradinho, DF</small></a>
+<a class="bt" href="https://www.thequeen.com.br" target="_blank" rel="noopener">Conhecer o site<small>thequeen.com.br</small></a>
+<div class="redes"><a href="https://www.instagram.com/queenstudiobeauty" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@thequeenstudiobeauty" target="_blank" rel="noopener">TikTok</a></div>`;
+$('#lp').innerHTML=links;
+
+const cam=$('#cam'); let origem;
+const fecha=()=>{cam.innerHTML='';$('#tela .rola').inert=false;origem?.focus({preventScroll:true})};
+const abre=(cls,tit,html)=>{origem=document.activeElement;$('#tela .rola').inert=true;cam.innerHTML=`<div class="cam ${cls}"><header><button class="volta" aria-label="Voltar ao perfil">${ic.volta}</button>${tit}</header><div class="corpo">${html}</div></div>`;const b=cam.querySelector('.volta');b.onclick=fecha;b.focus({preventScroll:true})};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&cam.innerHTML)fecha()});
+$('#abre-link').onclick=()=>abre('links','linktr.ee',links);
+$('#hd').onclick=e=>{const b=e.target.closest('[data-h]');if(!b)return;const h=H[b.dataset.h];abre('dest','Destaque',`<img src="d/${h[0]}.jpg" alt=""><h3>${h[1]}</h3><p>${h[2]}</p>`)};
+$('#gd').onclick=e=>{const b=e.target.closest('[data-p]');if(!b)return;const p=P[b.dataset.p],n=p[2].length;
+ abre('','Publicações',`<div class="quem"><img src="d/av.jpg" alt="">queenstudiobeauty</div>`+(p[4]?`<video src="${p[4]}" poster="${p[2][0]}" controls playsinline preload="metadata" style="width:100%;aspect-ratio:9/16"></video>`:`<div class="car" tabindex="0" aria-label="${p[1]}">${p[2].map((s,i)=>`<img src="${s}" width="810" height="1012" alt="${p[1]}, imagem ${i+1} de ${n}">`).join('')}</div>`)+(n>1?`<div class="ctl"><button data-m="-1" aria-label="Imagem anterior">${ic.volta}</button><span>1 de ${n}</span><button data-m="1" aria-label="Próxima imagem">${ic.ir}</button></div>`:'')+`<div class="leg"></div>`);
+ cam.querySelector('.leg').textContent=L[p[0]]||p[1];
+ if(n>1){const c=cam.querySelector('.car'),i=()=>Math.round(c.scrollLeft/c.clientWidth);c.onscroll=()=>cam.querySelector('.ctl span').textContent=`${i()+1} de ${n}`;
+  const m=d=>c.scrollTo({left:Math.max(0,Math.min(n-1,i()+d))*c.clientWidth});cam.querySelectorAll('[data-m]').forEach(x=>x.onclick=()=>m(+x.dataset.m));c.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();m(d)}}}};
+
+for(const v of ['antes','depois'])$('#v-'+v).onclick=()=>{$('.fones').dataset.v=v;for(const x of ['antes','depois'])$('#v-'+x).setAttribute('aria-pressed',x===v)};
+
+const I=['Foto de perfil','Nome e bio','Destaques','Página de links','Posts do feed','Posts de Natal','Reels'];
+$('#form').innerHTML=I.map((t,i)=>`<fieldset><legend>${t}</legend><div class="op"><label><input type="radio" name="i${i}" id="i${i}s" value="Aprovado"><span>Aprovado</span></label><label><input type="radio" name="i${i}" id="i${i}m" value="Quero mudar"><span>Quero mudar</span></label></div></fieldset>`).join('')+`<label for="obs" style="display:block;border-top:1px solid var(--mar);padding-top:18px">O que você quer mudar?</label><textarea id="obs"></textarea><button class="cop">Copiar resposta</button><p id="ok" role="status"></p>`;
+const K='queen-perfil', est=()=>({r:I.map((_,i)=>document.querySelector(`[name=i${i}]:checked`)?.value||''),o:$('#obs').value});
+const poe=s=>{if(!s?.r)return;s.r.forEach((v,i)=>{const e=[...document.querySelectorAll(`[name=i${i}]`)].find(x=>x.value===v);if(e)e.checked=true});$('#obs').value=s.o||''};
+try{poe(JSON.parse(localStorage.getItem(K)))}catch{}
+$('#form').oninput=()=>{try{localStorage.setItem(K,JSON.stringify(est()))}catch{}};
+$('#form').onsubmit=async e=>{e.preventDefault();const s=est(),t='Novo perfil The Queen\n'+I.map((n,i)=>`${n}: ${s.r[i]||'ainda não marquei'}`).join('\n')+(s.o.trim()?`\n\nObservações: ${s.o.trim()}`:'');
+ try{await navigator.clipboard.writeText(t);$('#ok').textContent='Resposta copiada. Agora é só colar na conversa com a Laila.'}catch{$('#obs').value=t;$('#obs').select();$('#ok').textContent='Não consegui copiar sozinho. O texto está no campo acima, selecione e copie.'}};
+}
+</script>
+</body>
+</html>
